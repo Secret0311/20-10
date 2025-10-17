@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng 20 - 10</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div id="initial-screen" class="screen">
+            <h1 class="main-title">Tặng nè</h1>
+            <div id="bunny-image">
+                <img src="images/bunny.jpg" alt="Bunny holding a flower">
+            </div>
+            <p class="instruction">Chạm vào ảnh</p>
+        </div>
+
+        <div id="main-screen" class="screen hidden">
+            <h2 class="main-greeting">Chúc mừng ngày phụ nữ Việt Nam</h2>
+            <h2 class="date-greeting">20-10</h2>
+            
+            <div id="flower-rain-area">
+                </div>
+
+            <div id="popup-box" class="popup hidden">
+                <p class="popup-title">Gửi em 💖</p>
+                <p id="popup-message-content" class="popup-message">
+                    Bấm vào bông hoa để nhận lời chúc!
+                </p>
+            </div>
+            
+            <p id="wish-counter">Đã nhận: <span id="current-count">0</span> / 5</p>
+            
+            <a id="next-page-link" href="heart.html" class="hidden next-button">Tiếp theo</a>
+        </div>
+    </div>
+    
+    <audio id="background-music" loop autoplay>
+        <source src="music/background_music.mp3" type="audio/mp3">
+    </audio>
+
+    <script src="index.js"></script> 
+</body>
+</html>
